@@ -24,7 +24,7 @@ Manager Manual
 --------------------
 
 수리 및 기타 내역
-----------
+------------------
 
 **Error 327/5**
    * Error Code 327/5 (전원 부족 및 펌웨어 업데이트)
@@ -83,14 +83,15 @@ Manager Manual
    * (2025-06) diagnostic log 업로드
    * (2025-07-23) 빌드 챔버 퀵 보냄 (퀵 공공칠빵) (결제: 중견 - 최영진 연구원)
    * (2025-09-02) 빌드 챔버 수리 및 엘코퍼레이션 출장 방문
-   - 옵티컬 카세트 → 안지워지는 흐릿한 부분… 옵티컬 카세트 하나 새로 사는 것도 방법
-   - 고장 원인 추정 → the quartz heaters (필라멘트 유리관) → **양쪽다 교체 완료**
-   - Fuse1 단종 소식
-   - 워런티 (1년, 3년, 5년): 엘코퍼에서 싹다 점검 후에 이상 없으면, 공식 워런티를 들 수 있다. 1년에 1000만원인가? 자세한 내용은 이메일로 알려주시기로 함
-   - 리퍼비시(to Fuse1+) 가능한지도 나중에 알려주시기로 함
-   - 서류 제출 완료 (**2025-10-15** 일자로 서류 통일)
 
-**3차 빌드챔버 수리**
+     - 옵티컬 카세트 → 안지워지는 흐릿한 부분… 옵티컬 카세트 하나 새로 사는 것도 방법
+     - 고장 원인 추정 → the quartz heaters (필라멘트 유리관) → **양쪽다 교체 완료**
+     - Fuse1 단종 소식
+     - 워런티 (1년, 3년, 5년): 엘코퍼에서 싹다 점검 후에 이상 없으면, 공식 워런티를 들 수 있다. 1년에 1000만원인가? 자세한 내용은 이메일로 알려주시기로 함
+     - 리퍼비시(to Fuse1+) 가능한지도 나중에 알려주시기로 함
+     - 서류 제출 완료 (**2025-10-15** 일자로 서류 통일)
+
+2025-10-04: **3차 빌드챔버 수리**
    * 현상: `Perimeter Melting <https://support.formlabs.com/s/article/Melting-SLS?language=en_US>`_
 
    * (2025-10-04) 동일한 현상으로 빌드 챔버 모터 동작 걸림.
@@ -100,6 +101,7 @@ Manager Manual
      (이미 엘코퍼레이션에서 제안해준 방법들)
 
    * (2025-12) 교수님 상담
+
      #. 수리 계속 하라고 하심
      #. 사람들이 정말 필요로 하는지 수요 조사 필요
      #. Formlabs 의 SLS 제품이 좋은 선택인지 - 다른 제품은 있는지
@@ -116,6 +118,9 @@ Manager Manual
      (선택1) 빌드챔버 교체 안하기 → 베드, 실링, RTD센서, 히팅센서 교체 오망. 
      (선택2) 새로 교체하기. 견적서 보내주심.
 
+   * (2026-08-25) 프로토텍으로부터 빌드챔버 견적서 받음. 업체에서 해외 수입이라 시간이 걸린다고 함.
+     (2026-12-07) 빌드챔버 받음. (2026-12-08) 빌드챔버 장착 완료 및 테스트 출력.
+
 
 --------------------
 
@@ -123,7 +128,7 @@ Manager Manual
 -----------
 
 영일교육
-~~~~~~~
+~~~~~~~~~~
 * `(주)영일교육시스템 <https://yes01.co.kr/>`_
 * 박건태 부장: 010-4203-2923 / gtpark@yes01.co.kr
 * 박진홍 차장: 010-9253-3459 / jinhongpark@yes01.co.kr
@@ -139,14 +144,14 @@ Manager Manual
    * DA솔루션 주소: 경기도 화성시 동탄기흥로 590 동탄센트럴에이스타워 B동 605호
 
 엘코퍼레이션
-~~~~~~~
+~~~~~~~~~~~~~~
 * 경기도 성남시 분당구 판교로 723, 분당테크노파크 B동 305-1호
 
 
 --------------------
 
 기타 Information
----------
+------------------
 .. note::
    유감스럽게도 Fuse1은 출시한지 2년이 지나기 전에, 공식적으로 단종되었다.
 
@@ -160,20 +165,20 @@ Manager Manual
 * `Powder recovery 영상 <https://youtu.be/rryowvf6QH8?si=uCFaisBZRITaEC0j>`_
 
 재료 교체
-~~~~~~~
+~~~~~~~~~~~
 (작성 예정)
 
 Queue 큐
-~~~~~~~
+~~~~~~~~~~
 * 큐 업로드 오래걸리는 이유는 폼랩 서버 문제다.
 
 장비 설치
-~~~~~~~
+~~~~~~~~~~~
 - 진공 청소기 **접지** 필수!!
 - Fuse 장비 뒷면 공간 확보 필요 (팬 환기구 위치함)
 
 Maintenance
-~~~~~~~
+~~~~~~~~~~~
 - RTD 센서 고장은 Fuse1 의 종특이었다고 한다. 하하하하. 10 개 팔면 5개는 RTD센서 고장으로 연락이 왔다고 한다. Fuse1+는 그런 문제가 없다.
 - 엘코퍼에서 구입하지 않았더라도, 엘코퍼레이션에서 한 번 크게 점검하고나서는 (Formlabs 본사에 confirm까지 받으면) **Warranty ‘연장’** 이 가능하다. 따라서 이것도 한번 생각해보시라.
 - **IR sensor** 부분을 청소하지 않으면, 더 강하게 레이저를 쏘기 때문에 파우더가 완전 경화되어 **debris가 발생** 한다. → 모터 고장 유발
@@ -185,19 +190,20 @@ Maintenance
    - `유지보수 가이드 엘코퍼레이션 <https://support.lcorporation.co.kr/hc/ko/sections/30778049681689-Fuse-1-유지보수>`_
 
 재료 및 기타 소모품 판매처
-~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 - `엘코퍼레이션 판매처 <https://shop.lcorporation.co.kr/product/product_list.asp?code1=3&code2=4&code3=1#>`_
 - `쓰리디몬 판매처 <https://www.3dmon.co.kr/main/board.php?bo_table=shop&sca=재료%3A분말>`_
 - `보스앤택 (네이버) 판매처 <https://smartstore.naver.com/bosntech/products/10272429065>`_
 - `더블에이엠 판매처 <https://aamkorea.co.kr/store_formlabs?page=5>`_
 
 진공청소기 : Delfin사 MLT300
-~~~~~~~~~
-- Formlabs 공식 fuse1 vacuum 청소기 `Link <https://formlabs.com/store/accessories/industrial-vacuum-110v/?srsltid=AfmBOorj7KHiWHDR4VNTnqNmVlBkRFKyMz09fkX8dVijcolLH0KqlqGv>`_
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Formlabs 공식 fuse1 vacuum 청소기 `Link <https://formlabs.com/store/accessories/industrial-vacuum-110v/?srsltid=AfmBOorj7KHiWHDR4VNTnqNmVlBkRFKyMz09fkX8dVijcolLH0KqlqGv>`__
 
 정식 메뉴얼
-   - `PDF 다운받기 <https://s3.amazonaws.com/servicecloudassets.formlabs.com/media/Fuse Sift/Delfin MTL300BL manual (EN%2C FR).pdf>`_
+   - `PDF 다운받기 <https://s3.amazonaws.com/servicecloudassets.formlabs.com/media/Fuse%20Sift/Delfin%20MTL300BL%20manual%20(EN%2C%20FR).pdf>`_
    - `사이트 바로가기 <https://www.delfinvacuums.com/en/industrial-vacuum-cleaners/atex-z22-certified-compact-single-phase-industrial-vacuum-cleaner-300-bl>`_
 
-- 청소기 판매처 `Link <https://www.im3d.co.kr/bbs/content.php?co_id=DE300BL>`_
-- 청소기 먼지봉투 `Link <https://store.thinglab.com.au/products/vacuum-bag-filter>`_ (국내에서 안 팔음)
+- 청소기 판매처 `Link <https://www.im3d.co.kr/bbs/content.php?co_id=DE300BL>`__
+- 청소기 먼지봉투 `Link <https://store.thinglab.com.au/products/vacuum-bag-filter>`__ (국내에서 안 팔음)
