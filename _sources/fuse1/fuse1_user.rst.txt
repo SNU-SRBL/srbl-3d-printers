@@ -7,10 +7,11 @@ User Guide
 
 Fuse1 이용 방법
 ----------
-#. STL 파일과 `PreForm <https://formlabs.com/kr/software/preform/>`_ 프로그램을 이용해서 큐 올리기  
+#. STL 파일과 `PreForm <https://formlabs.com/kr/software/preform/>`_ 프로그램을 이용해서 큐 올리기  (유선으로 큐 올리기를 강력히 추천)
 #. Hopper에 파우더 양 확인하기 (파우더 쌓아두지 말기)
       * 파우더 부족하면 ``fill``, ``mix`` 진행하여 Hopper에 보충하기
-#. 빌드챔버 (플러그 까지) 장착 후 프린트 시작
+#. 아래 ``사용 전 필수 점검 사항`` 을 수행한 후, 빌드챔버 (플러그 까지) 장착하여 프린트 진행하기
+#. 프린트가 종료되면, 빌드챔버를 꺼내어 Sift로 후처리 진행하기
 
 .. list-table:: 
    :widths: 33 33 33
@@ -27,9 +28,6 @@ Fuse1 이용 방법
      - .. figure:: /_static/fuse1/user-image3.png
           :width: 100%
           :align: center
-
-.. warning::
-   온도가 내려가기 전까지 절대 꺼내지 마세요. 화상 위험이 있습니다. (Cooling time 지켜주세요.)
 
 .. note::
    ⚠️🚦 사용 전 필수 점검 사항!! (매 프린트 시작 전!! 무조건 수행)
@@ -60,6 +58,9 @@ Fuse1 이용 방법
           :width: 100%
           :align: center
 
+
+.. warning::
+   온도가 내려가기 전까지 절대 꺼내지 마세요. 화상 위험이 있습니다. (Cooling time 지켜주세요.)
 
 ------------------
 
