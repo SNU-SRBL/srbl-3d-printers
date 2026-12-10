@@ -3,7 +3,7 @@ Formlabs Fuse 1
 
 .. note::
    🚧 **Under Construction** 🚧
-   Fuse 1 은 현재 수리 받는 중입니다.
+   Fuse 1 은 현재 임시 운영 중 입니다.
 
 Welcome to the documentation for the **Formlabs Fuse 1**.
 The **Formlabs Fuse 1** is an industrial Selective Laser Sintering (SLS) 3D printer designed 
